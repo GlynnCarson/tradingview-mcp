@@ -50,8 +50,8 @@
    "notional": 5062.08,
    "risk_amount": 101.06,
    "max_hold_bars": 60,
-   "bars_held": 39,
-   "mark_price": 47664.16
+   "bars_held": 53,
+   "mark_price": 47470.03
   }
  ],
  "closed_trades": [
@@ -1173,7 +1173,7 @@
   }
  },
  "last_processed": {
-  "btc_squeeze_1h": 1797177600000,
-  "eth_squeeze_1h_gated": 1797177600000
+  "btc_squeeze_1h": 1797228000000,
+  "eth_squeeze_1h_gated": 1797228000000
  }
 }
