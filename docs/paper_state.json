@@ -34,26 +34,10 @@
    }
   ]
  },
- "capital": 10106.421070277534,
+ "capital": 10036.884641121924,
  "peak_capital": 10545.713866256514,
  "killed": false,
- "open_positions": [
-  {
-   "strategy_id": "btc_squeeze_1h",
-   "symbol": "BTCUSDT",
-   "direction": "long",
-   "entry_ts": 1797037200000,
-   "entry_date": "2026-12-12 01:00",
-   "entry_price": 47473.68,
-   "stop": 46525.870001,
-   "target": 48895.394999,
-   "notional": 5062.08,
-   "risk_amount": 101.06,
-   "max_hold_bars": 60,
-   "bars_held": 53,
-   "mark_price": 47470.03
-  }
- ],
+ "open_positions": [],
  "closed_trades": [
   {
    "strategy_id": "btc_squeeze_1h",
@@ -1008,6 +992,24 @@
    "net_return_pct": -2.471,
    "pnl": -108.28,
    "capital_after": 10106.42
+  },
+  {
+   "strategy_id": "btc_squeeze_1h",
+   "symbol": "BTCUSDT",
+   "direction": "long",
+   "entry_date": "2026-12-12 01:00",
+   "entry_price": 47473.68,
+   "notional": 5062.08,
+   "stop": 46525.870001,
+   "target": 48895.394999,
+   "exit_date": "2026-12-14 14:00",
+   "exit_price": 46888.01,
+   "exit_reason": "time",
+   "bars_held": 60,
+   "gross_return_pct": -1.2337,
+   "net_return_pct": -1.3737,
+   "pnl": -69.54,
+   "capital_after": 10036.88
   }
  ],
  "daily": {
@@ -1170,10 +1172,14 @@
   "2026-12-11": {
    "start_capital": 10324.294826310092,
    "realized_pnl": -217.87375603255603
+  },
+  "2026-12-14": {
+   "start_capital": 10106.421070277534,
+   "realized_pnl": -69.53642915561109
   }
  },
  "last_processed": {
-  "btc_squeeze_1h": 1797228000000,
-  "eth_squeeze_1h_gated": 1797228000000
+  "btc_squeeze_1h": 1797303600000,
+  "eth_squeeze_1h_gated": 1797303600000
  }
 }
