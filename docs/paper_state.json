@@ -37,7 +37,23 @@
  "capital": 9959.564351042665,
  "peak_capital": 10545.713866256514,
  "killed": false,
- "open_positions": [],
+ "open_positions": [
+  {
+   "strategy_id": "btc_squeeze_1h",
+   "symbol": "BTCUSDT",
+   "direction": "long",
+   "entry_ts": 1798354800000,
+   "entry_date": "2026-12-27 07:00",
+   "entry_price": 49610.6,
+   "stop": 49073.35591,
+   "target": 50416.466135,
+   "notional": 9196.94,
+   "risk_amount": 99.6,
+   "max_hold_bars": 60,
+   "bars_held": 6,
+   "mark_price": 49596.53
+  }
+ ],
  "closed_trades": [
   {
    "strategy_id": "btc_squeeze_1h",
@@ -1241,7 +1257,7 @@
   }
  },
  "last_processed": {
-  "btc_squeeze_1h": 1798351200000,
-  "eth_squeeze_1h_gated": 1798351200000
+  "btc_squeeze_1h": 1798376400000,
+  "eth_squeeze_1h_gated": 1798376400000
  }
 }
